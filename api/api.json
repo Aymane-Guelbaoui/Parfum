@@ -1,0 +1,60 @@
+{
+  "produits": [
+    {
+      "id": 1,
+      "name": "Dior Sauvage",
+      "description": "Un parfum frais et puissant aux notes de bergamote, de poivre et d’ambre gris.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 120.00
+    },
+    {
+      "id": 2,
+      "name": "Bleu de Chanel",
+      "description": "Un parfum boisé et aromatique alliant des notes d’agrumes et de santal pour une élégance intemporelle.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 135.50
+    },
+    {
+      "id": 3,
+      "name": "Yves Saint Laurent Black Opium",
+      "description": "Un parfum féminin et audacieux aux notes de café, de vanille et de fleurs blanches.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 110.99
+    },
+    {
+      "id": 4,
+      "name": "Tom Ford Oud Wood",
+      "description": "Un parfum luxueux et exotique mêlant le bois d’oud, le santal et la cardamome.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 250.00
+    },
+    {
+      "id": 5,
+      "name": "Maison Francis Kurkdjian Baccarat Rouge 540",
+      "description": "Une fragrance emblématique aux notes de jasmin, de safran et d’ambre gris.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 310.00
+    },
+    {
+      "id": 6,
+      "name": "Dolce & Gabbana Light Blue",
+      "description": "Un parfum frais et lumineux aux senteurs de citron, de pomme verte et de cèdre.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 95.99
+    },
+    {
+      "id": 7,
+      "name": "Dolce & Gabbana Light Blue",
+      "description": "Un parfum frais et lumineux aux senteurs de citron, de pomme verte et de cèdre.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 95.99
+    },
+    {
+      "id": 8,
+      "name": "Dolce & Gabbana Light Blue",
+      "description": "Un parfum frais et lumineux aux senteurs de citron, de pomme verte et de cèdre.",
+      "img": "./src/assets/images/parfum.webp",
+      "prix": 95.99
+    }
+  ]
+}
